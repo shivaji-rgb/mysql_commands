@@ -1,3 +1,0 @@
-1)inser into table_name (col_name-1,col_name-1,col_name-1) values(val-1,val-2,val-3);------->inser into the table
-2)update table_name SET col_name = value where col_name (condtion) value-------------->to update the specific column
-3)delete from table_name where (some condtion)---------->to deletethe specific records from the table

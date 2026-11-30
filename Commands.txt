@@ -1,0 +1,18 @@
+1)inser into table_name (col_name-1,col_name-1,col_name-1) values(val-1,val-2,val-3);------->inser into the table
+2)update table_name SET col_name = value where col_name (condtion) value-------------->to update the specific column
+3)delete from table_name where (some condtion)---------->to deletethe specific records from the table
+4)
+
+========================================== agrregation =========================
+1) select count(*) as totalCount from table_name----------->shows the no of records available in the tables
+2)select avg(age) as avgAge from table_name;----------------->shows the average age of the entire records
+3) select min(age) as the minAge from table_name;------------>shows the minimum age of the rentire records
+4)select max(age) as the maxage from table_name;------------->show the maximum age of all the records
+5) select sum(age) as toatalAge from table_name;------------->show the total age of the table records
+
+====================================================================== JOINS =======================================
+joins are used used to combine the two or more table based on the related columns of the table to process the data
+
+1)Inner join:
+we can view the common records of any two table representing the same column
+select columns we wants to view from table-1 a inner join table-2 b  on a.colname  = b.colname
