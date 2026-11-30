@@ -16,3 +16,42 @@ joins are used used to combine the two or more table based on the related column
 1)Inner join:
 we can view the common records of any two table representing the same column
 select columns we wants to view from table-1 a inner join table-2 b  on a.colname  = b.colname
+
+
+2)outer join:   select columns we wants to view from table-1 a outer join table-2 b  on a.colname  = b.colname
+it will give the entire columns data including the null
+
+3)right join : 
+select columns we wants to view from table-1 a right join table-2 b  on a.colname  = b.colname
+-->gives priority to the right side table includes the every record in it and keeps the null if the same column not found
+
+4)left join : 
+select columns we wants to view from table-1 a left join table-2 b  on a.colname  = b.colname
+-->gives priority to the left side table includes the every record in it and keeps the null if the same column not found
+
+
+5)cartesian product(cross join):
+select column names from table-1 cross join table-2;
+shows all the permutations and combinations of the columns
+
+6)self join:
+========================================== tcl and dcl =============================
+A)tcl
+1)begin
+2)commit
+3)rollback
+
+
+B)dcl
+1)grant
+2)revoke
+
+========================================= view ====================================
+1)View are used to reuse any query which stores as a virtual table
+
+create view allstudentdata as select * from student;
+
+select * from allstudentdata;----------------->this will give the data 
+
+
+
