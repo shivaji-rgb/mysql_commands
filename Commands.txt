@@ -54,4 +54,11 @@ create view allstudentdata as select * from student;
 select * from allstudentdata;----------------->this will give the data 
 
 
+===================================== conditions ========================
+1)case
+syntax: case when condition then column end ;
+case when id>0  then name end asc ;
+
+
+
 
